@@ -1,0 +1,5 @@
+TMDB_API_KEY = "f827926c970f3356b60f2fba789ae073"
+import os
+
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+OMDB_API_KEY = "78ec8a2e"

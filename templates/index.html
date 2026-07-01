@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>SceneFinder AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎬 SceneFinder AI</h1>
+        <p>Upload a movie clip or reel</p>
+
+        <input type="file" id="videoFile" accept="video/*">
+
+        <br><br>
+
+        <button onclick="analyzeVideo()">Analyze Video</button>
+
+        <div id="result"></div>
+
+        <div class="confidence-bar">
+    <div class="fill" style="width:94%"></div>
+</div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
